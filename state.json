@@ -1,0 +1,26 @@
+{
+    "quizzes": [
+        {
+            "question": "what is the biggest animal on earth?",
+            "choices": [
+                "girrafe",
+                "elephant",
+                "t-rex",
+                "dolphin"
+            ],
+            "answer": 3
+        },
+        {
+            "question": "what is the tallest animal?",
+            "choices": [
+                "girrafe",
+                "ant",
+                "dog",
+                "mouse"
+            ],
+            "answer": 1
+        }
+    ],
+    "best_score": 100.0,
+    "best_score_details": "1/1"
+}
